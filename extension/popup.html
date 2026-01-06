@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Darija Translator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <header class="card-header">
+      <div>
+        <div class="title">Darija Translator</div>
+        <div class="subtitle">Original → Translation</div>
+      </div>
+      <button id="closeBtn" class="close-btn" title="Fermer">✕</button>
+    </header>
+
+    <main class="card-body">
+      <label for="inputText" class="sr-only">Text to translate</label>
+      <textarea id="inputText" placeholder="Entrez le texte..." rows="4"></textarea>
+
+      <div class="actions">
+        <button id="translateBtn" class="btn-primary">
+          <span class="btn-text">Traduire</span>
+          <span id="spinner" class="spinner hidden" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div id="outputWrap" class="output-wrap" aria-live="polite">
+        <div class="output-label">Translation</div>
+        <div class="output-row">
+          <div id="outputText" class="output-text" dir="auto">(Résultat ici)</div>
+          <button id="copyBtn" class="btn-copy" title="Copier">Copier</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="card-footer">
+      <small>Translation powered by your Java backend</small>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
